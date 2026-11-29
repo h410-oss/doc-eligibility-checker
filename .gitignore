@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 環境変数（APIキーなど）
+.env
+
+# テスト用PDFや一時データ
+data/
+!data/sample_pdfs/.gitkeep
